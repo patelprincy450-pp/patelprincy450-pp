@@ -1,6 +1,6 @@
 # Hi, I'm Princy Patel 
 
-🎓 BTech CSE (Advanced AI with IBM) student, 1st year
+🎓 BTech CSE (Advanced AI with IBM) student.
 📊 Learning Data Analytics through my college skills training program
 📍 Madhya Pradesh, India
 
